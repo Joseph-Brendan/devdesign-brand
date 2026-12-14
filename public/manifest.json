@@ -1,0 +1,242 @@
+{
+ "base_url": "https://devdesign-brand.jbrendan86.workers.dev",
+ "updated": "2026-12-14",
+ "assets": [
+  {
+   "category": "logo",
+   "path": "/logo/stacked.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/stacked.svg",
+   "label": "Stacked (primary), on light",
+   "size": "8 KB",
+   "png": "/logo/png/stacked.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/stacked-dark.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/stacked-dark.svg",
+   "label": "Stacked (primary), on dark",
+   "size": "8 KB",
+   "png": "/logo/png/stacked-dark.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/stacked-reversed.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/stacked-reversed.svg",
+   "label": "Stacked (primary), on purple",
+   "size": "8 KB",
+   "png": "/logo/png/stacked-reversed.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/stacked-black.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/stacked-black.svg",
+   "label": "Stacked (primary), one colour",
+   "size": "8 KB",
+   "png": "/logo/png/stacked-black.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/horizontal.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/horizontal.svg",
+   "label": "Horizontal (website), on light",
+   "size": "8 KB",
+   "png": "/logo/png/horizontal.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/horizontal-dark.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/horizontal-dark.svg",
+   "label": "Horizontal (website), on dark",
+   "size": "8 KB",
+   "png": "/logo/png/horizontal-dark.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/horizontal-reversed.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/horizontal-reversed.svg",
+   "label": "Horizontal (website), on purple",
+   "size": "8 KB",
+   "png": "/logo/png/horizontal-reversed.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/horizontal-black.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/horizontal-black.svg",
+   "label": "Horizontal (website), one colour",
+   "size": "8 KB",
+   "png": "/logo/png/horizontal-black.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/box.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/box.svg",
+   "label": "The box (icon), on light",
+   "size": "3 KB",
+   "png": "/logo/png/box.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/box-reversed.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/box-reversed.svg",
+   "label": "The box (icon), on purple",
+   "size": "3 KB",
+   "png": "/logo/png/box-reversed.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/box-black.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/box-black.svg",
+   "label": "The box (icon), one colour",
+   "size": "3 KB",
+   "png": "/logo/png/box-black.png"
+  },
+  {
+   "category": "logo",
+   "path": "/logo/wordmark.svg",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/logo/wordmark.svg",
+   "label": "Full wordmark",
+   "size": "9 KB",
+   "png": "/logo/png/wordmark.png"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/banner-facebook-851x315.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/banner-facebook-851x315.png",
+   "label": "banner facebook 851x315",
+   "size": "19 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/banner-linkedin-1128x191.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/banner-linkedin-1128x191.png",
+   "label": "banner linkedin 1128x191",
+   "size": "18 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/banner-x-1500x500.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/banner-x-1500x500.png",
+   "label": "banner x 1500x500",
+   "size": "42 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/banner-youtube-2560x1440.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/banner-youtube-2560x1440.png",
+   "label": "banner youtube 2560x1440",
+   "size": "109 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/carousel-1-1080x1350.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/carousel-1-1080x1350.png",
+   "label": "carousel 1 1080x1350",
+   "size": "68 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/carousel-2-1080x1350.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/carousel-2-1080x1350.png",
+   "label": "carousel 2 1080x1350",
+   "size": "89 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/carousel-3-1080x1350.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/carousel-3-1080x1350.png",
+   "label": "carousel 3 1080x1350",
+   "size": "88 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/carousel-4-1080x1350.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/carousel-4-1080x1350.png",
+   "label": "carousel 4 1080x1350",
+   "size": "76 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/carousel-5-1080x1350.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/carousel-5-1080x1350.png",
+   "label": "carousel 5 1080x1350",
+   "size": "66 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/post-landscape-1600x900.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/post-landscape-1600x900.png",
+   "label": "post landscape 1600x900",
+   "size": "62 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/post-reveal-1080x1350.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/post-reveal-1080x1350.png",
+   "label": "post reveal 1080x1350",
+   "size": "61 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/post-teaser-1080x1350.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/post-teaser-1080x1350.png",
+   "label": "post teaser 1080x1350",
+   "size": "76 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/profile-picture-800x800.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/profile-picture-800x800.png",
+   "label": "profile picture 800x800",
+   "size": "23 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/profile-picture-light-800x800.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/profile-picture-light-800x800.png",
+   "label": "profile picture light 800x800",
+   "size": "23 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/story-1080x1920.png",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/story-1080x1920.png",
+   "label": "story 1080x1920",
+   "size": "88 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/and-loop-1x1.mp4",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/and-loop-1x1.mp4",
+   "label": "and loop 1x1",
+   "size": "98 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/and-reveal-9x16.mp4",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/and-reveal-9x16.mp4",
+   "label": "and reveal 9x16",
+   "size": "206 KB"
+  },
+  {
+   "category": "social/2026-12-rollout",
+   "path": "/social/2026-12-rollout/and-story-9x16.mp4",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/social/2026-12-rollout/and-story-9x16.mp4",
+   "label": "and story 9x16",
+   "size": "628 KB"
+  },
+  {
+   "category": "print",
+   "path": "/print/letterhead-letter.pdf",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/print/letterhead-letter.pdf",
+   "label": "Letterhead, US Letter",
+   "size": "29 KB"
+  },
+  {
+   "category": "fonts",
+   "path": "/fonts/fonts.css",
+   "url": "https://devdesign-brand.jbrendan86.workers.dev/fonts/fonts.css",
+   "label": "Geist and Geist Mono web fonts",
+   "size": "1 KB"
+  }
+ ]
+}
